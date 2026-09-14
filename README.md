@@ -39,10 +39,10 @@ Improve
 * **01** - DSA Introduction ✅
 * **02** - JS Essentials ✅
 * **03** - Operator ✅
-* **04** - Function 
-* **05** - Conditional Statement
-* **06** - Switch Case
-* **07** - Assignment On Conditional Statement
+* **04** - Function ✅
+* **05** - Conditional Statement ✅
+* **06** - Switch Case ✅
+* **07** - Assignment On Conditional Statement ✅
 * **08** - Introduction of Loop
 * **09** - Loop Problem Part 1
 * **10** - Loop Problem Part 2
