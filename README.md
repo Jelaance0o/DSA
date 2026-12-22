@@ -45,8 +45,8 @@ Improve
 * **07** - Assignment On Conditional Statement ✅
 * **08** - Introduction of Loop ✅
 * **09** - Loop Problem Part 1 ✅
-* **10** - Loop Problem Part 2
-* **11** - Break and Continue
+* **10** - Loop Problem Part 2 ✅
+* **11** - Break and Continue 
 * **12** - While Loop Part 1
 * **13** - While Loop Part 2
 * **14** - Do-While Loop and Their Problem
